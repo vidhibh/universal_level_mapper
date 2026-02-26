@@ -1,0 +1,213 @@
+title,expected_level
+senior prompt engineer,L4
+staff software engineer,L5
+principal machine learning engineer,L6
+engineering manager,L7
+director of engineering,L8
+vp engineering,L9
+senior accountant,L3
+finance manager,L5
+director of finance,L8
+chief financial officer,L9
+hr executive,L2
+senior recruiter,L3
+hr manager,L5
+director of human resources,L8
+marketing executive,L2
+senior marketing manager,L4
+director of marketing,L8
+sales executive,L2
+regional manager,L7
+vice president sales,L9
+operations executive,L2
+operations manager,L5
+head of operations,L8
+customer support associate,L1
+legal associate,L2
+distinguished engineer,L8
+fellow engineer,L9
+solutions architect,L6
+cloud security architect,L6
+site reliability engineer,L3
+senior site reliability engineer,L4
+devops engineer,L3
+platform engineer,L3
+prompt engineer,L3
+ai safety specialist,L3
+ml ops engineer,L4
+research scientist,L4
+quantitative analyst,L3
+investment analyst,L2
+risk manager,L5
+chief risk officer,L9
+compliance manager,L5
+procurement manager,L5
+supply chain manager,L5
+head of procurement,L8
+logistics coordinator,L2
+plant head,L8
+quality assurance manager,L5
+chief information security officer,L9
+information security manager,L7
+it support specialist,L2
+technical support engineer,L3
+customer success manager,L3
+account executive,L2
+enterprise account executive,L3
+sales development representative,L1
+business development manager,L5
+partnerships manager,L5
+head of partnerships,L8
+brand manager,L5
+growth manager,L5
+performance marketing manager,L5
+content strategist,L3
+communications manager,L5
+public relations manager,L5
+chief communications officer,L9
+hr generalist,L2
+talent acquisition specialist,L3
+people operations manager,L5
+compensation and benefits manager,L5
+chief people officer,L9
+office administrator,L2
+executive assistant,L2
+program coordinator,L2
+program director,L8
+project manager,L5
+senior project manager,L6
+delivery manager,L5
+scrum master,L3
+agile coach,L6
+legal counsel,L4
+senior legal counsel,L4
+general counsel,L9
+corporate strategy manager,L6
+chief of staff,L7
+founder and ceo,L9
+distinguished data scientist,L8
+fellow data scientist,L9
+chief architect,L9
+enterprise architect,L6
+security architect,L6
+data governance manager,L5
+data protection officer,L8
+chief data officer,L9
+head of data governance,L8
+ml research engineer,L4
+applied scientist,L4
+principal applied scientist,L6
+staff machine learning engineer,L5
+site lead,L7
+country manager,L7
+area sales manager,L5
+zonal sales manager,L5
+national sales manager,L6
+inside sales representative,L1
+presales consultant,L3
+solutions consultant,L3
+customer success lead,L5
+customer success director,L8
+technical account manager,L5
+account manager,L5
+key account manager,L5
+channel partner manager,L5
+partner enablement manager,L5
+revops manager,L5
+sales operations manager,L5
+head of revenue operations,L8
+chief legal officer,L9
+deputy general counsel,L8
+associate general counsel,L8
+legal operations manager,L5
+contracts manager,L5
+privacy counsel,L4
+information governance manager,L5
+chief compliance officer,L9
+anti money laundering analyst,L3
+forensic accountant,L3
+internal audit manager,L5
+head of internal audit,L8
+treasury manager,L5
+tax manager,L5
+controller,L8
+corporate controller,L8
+finance controller,L8
+assistant controller,L6
+chief accounting officer,L9
+head of fp&a,L8
+fp&a manager,L5
+budget analyst,L2
+payroll specialist,L3
+benefits administrator,L2
+compensation analyst,L3
+people analytics manager,L5
+head of talent acquisition,L8
+recruiting coordinator,L2
+sourcer,L2
+executive recruiter,L5
+chief talent officer,L9
+procurement analyst,L2
+supply planner,L2
+demand planner,L2
+inventory manager,L5
+warehouse manager,L5
+head of supply chain,L8
+chief supply chain officer,L9
+manufacturing engineer,L3
+production supervisor,L5
+quality engineer,L3
+qa analyst,L2
+qa lead,L5
+test architect,L6
+release manager,L5
+change manager,L5
+incident manager,L5
+service delivery manager,L5
+noc engineer,L2
+systems administrator,L3
+database administrator,L3
+network administrator,L3
+network engineer,L3
+cloud engineer,L3
+cloud operations engineer,L3
+platform reliability engineer,L4
+security operations analyst,L3
+soc analyst,L2
+threat intelligence analyst,L3
+penetration tester,L3
+red team lead,L5
+blue team manager,L5
+chief information officer,L9
+cio,L9
+deputy cio,L8
+it director,L8
+it manager,L7
+helpdesk technician,L1
+service desk manager,L5
+academic researcher,L3
+postdoctoral researcher,L4
+assistant professor,L5
+associate professor,L6
+professor,L8
+department chair,L8
+dean,L9
+medical officer,L5
+senior medical officer,L6
+chief medical officer,L9
+nurse practitioner,L4
+head nurse,L7
+clinical operations manager,L5
+hospital administrator,L7
+ngo program manager,L5
+policy analyst,L3
+public affairs manager,L5
+chief of policy,L8
+diplomatic attaché,L6
+mission director,L8
+chief of mission,L9
+founding engineer,L4
+startup advisor,L7
+entrepreneur in residence,L7
+board advisor,L8
+non executive director,L8
